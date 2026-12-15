@@ -22,15 +22,21 @@ Any non-code materials included in or distributed as part of the Mod, including 
 
 **0.5. Fork**
 
-A project created by copying, branching, modifying, or continuing the Codebase of the Mod. A Fork may contain modifications, additions, or removals of any part of the original source code.
+A project whose initial version's source code is a direct and complete copy of the original Mod's source code. Subsequent versions may contain deletions, additions, or modifications to any part of the original source code or other project content.
 
 **0.6. REP (Reverse-Engineered Project)**
 
-An independently created project developed through examination, analysis, or reverse engineering of the Mod, without incorporating, copying, or modifying any part of the original Codebase.
+An independently created project developed through examination, analysis, or reverse engineering of the Mod, which does not contain any code from the original Mod's Codebase.
 
 **0.7. Other Derivative**
 
 Any project that is in any way based on, derived from, or built upon the Mod, its functionality, implementation, or design, excluding Forks, Addons, and REPs.
+
+An Other Derivative may incorporate individual portions of the original Mod's source code, including individual classes, methods, or other code components, provided that the project does not retain or reproduce the original Codebase as a whole or substantially as a whole.
+
+An Other Derivative must contain independently developed code or code originating from third parties that forms a substantial part of its own implementation. Merely adding, removing, or modifying a minor amount of code in an otherwise substantially complete copy of the original Codebase does not qualify a project as an Other Derivative.
+
+A project that retains substantially the same overall source code structure and implementation as the original Mod shall be considered a Fork, regardless of the number of files added, removed, or modified.
 
 **0.8. Addon**
 
@@ -83,6 +89,20 @@ Any machine-learning system designed or used to generate, complete, transform, o
 **2.3.** Users may create Forks, REPs, Other Derivatives, and Addons, subject to the restrictions and requirements set forth in this License.
 
 **2.4.** Permission to create a project does not automatically grant permission to publicly distribute it. Distribution rights are governed by the relevant sections of this License.
+
+**2.5. Other Derivatives**
+
+Users may incorporate portions of the original Mod's source code into Other Derivatives, including individual classes, methods, and other code components.
+
+The incorporation of such portions alone does not automatically classify a project as a Fork, provided that the project is not created by copying, branching, or continuing the original Mod's Codebase and meets the definition of an Other Derivative under Section 0.7.
+
+This permission does not grant the right to use, incorporate, reproduce, modify, or redistribute original Assets. All restrictions concerning original Assets set forth in Section 8 remain applicable.
+
+**2.6. Reverse-Engineered Projects**
+
+Users may publicly publish and distribute REPs without obtaining prior approval or permission from the Author, provided that the REP complies with the requirements and restrictions of this License.
+
+No separate authorization or approval procedure is required for the public distribution of a REP.
 
 ---
 
@@ -142,37 +162,37 @@ Any machine-learning system designed or used to generate, complete, transform, o
 
 ## 7. Right to Create and Distribute Forks
 
-### 7.1. Sufficient Modifications
+### 7.1. Approval for Public Distribution
 
 **7.1.1.** Users may create Forks based on the Mod.
 
-**7.1.2.** The Author retains the sole right to determine whether the modifications made to a project are sufficient for that project to qualify as a Fork under this License.
+**7.1.2.** Before publicly distributing a compiled version of a Fork under their own name on CurseForge, Modrinth, or MCMod, the Fork developer must contact the Author through private messages on CurseForge and describe the intended modifications.
 
-**7.1.3.** This requirement is intended to prevent so-called "lazy forks", meaning projects that contain only minor or insignificant changes without meaningful modifications to the original Mod.
+**7.1.3.** The purpose of this review is exclusively to determine whether the proposed modifications are sufficient to justify allowing the developer to publicly distribute compiled versions of the Fork under their own name on the platforms listed in this Section.
 
-**7.1.4.** Before publicly distributing a Fork, the User must discuss the intended modifications with the Author through private messages on CurseForge.
+**7.1.4.** The Author retains the sole discretion to determine whether the proposed modifications are sufficient for granting this distribution permission.
 
-**7.1.5.** The Author may determine whether the proposed modifications are sufficient for the project to qualify as a Fork.
+**7.1.5.** If the Author does not respond within 90 (ninety) calendar days from the date the message was sent, permission to publicly distribute the Fork shall be considered granted.
 
-**7.1.6.** If the Author does not respond within 90 (ninety) calendar days from the date the message was sent, the request shall be considered approved.
+**7.1.6.** This 90-day approval mechanism is intended for situations in which the Author has discontinued work on the original project, become inactive, or is otherwise unavailable.
 
-**7.1.7.** This 90-day approval mechanism is intended for situations in which the Author has discontinued work on the original project, become inactive, or is otherwise unavailable.
+**7.1.7.** The absence of a response from the Author shall not indefinitely prevent Users from publicly distributing compiled versions of Forks.
 
-**7.1.8.** The absence of a response from the Author shall not indefinitely prevent Users from publicly distributing Forks.
+**7.1.8.** The User is responsible for retaining evidence of the original request and its submission date.
 
-**7.1.9.** The User is responsible for retaining evidence of the original request and its submission date.
+**7.1.9.** Once permission has been granted, either explicitly by the Author or through the 90-day mechanism, the developer may publicly distribute compiled versions of the specified Fork under their own name on CurseForge, Modrinth, and MCMod.
 
-**7.1.10.** Once approved, either explicitly by the Author or through the 90-day mechanism, the User is permitted to publicly distribute the specified Fork on CurseForge, Modrinth, and MCMod.
+**7.1.10.** Permission applies to all three platforms listed above. No separate requests are required for each platform.
 
-**7.1.11.** Approval applies to all three platforms listed above. No separate requests are required for each platform.
+**7.1.11.** If the first publicly distributed compiled version of a Fork does not contain the modifications approved by the Author during the CurseForge discussion, the Fork shall be considered in violation of this License.
 
-**7.1.12.** If the first publicly released version of a Fork does not contain the modifications determined by the Author to be sufficient during the CurseForge discussion, the Fork shall be considered in violation of this License.
+**7.1.12.** If the Author does not respond within the 90-day period, the first publicly distributed compiled version must contain the modifications described in the User's original request. If those modifications are not implemented, the Fork shall be considered in violation of this License.
 
-**7.1.13.** If the Author does not respond within the 90-day period, the first publicly released version must contain the modifications described in the User's original request. If those modifications are not implemented, the Fork shall be considered in violation of this License.
+**7.1.13.** The requirement to obtain approval for the sufficiency of modifications applies exclusively to the first publicly distributed compiled version of a Fork.
 
-**7.1.14.** The requirement to determine whether modifications are sufficient applies exclusively to the first publicly released version of a Fork.
+**7.1.14.** Subsequent updates to a Fork that has already received distribution permission under this Section are not subject to another assessment of whether its modifications are sufficient.
 
-**7.1.15.** Subsequent updates to a Fork that has already been approved or deemed approved under this Section are not subject to another assessment of whether its modifications are sufficient.
+**7.1.15.** This Section governs permission to distribute compiled versions of Forks on the specified hosting platforms. It does not determine whether a project qualifies as a Fork under Section 0.5.
 
 ### 7.2. Distribution Requirements
 
