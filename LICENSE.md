@@ -1,4 +1,4 @@
-# Minecraft Modification License (Specialized)
+# Minecraft Modification Controlled Inheritance License
 
 ## 0. Definitions
 
