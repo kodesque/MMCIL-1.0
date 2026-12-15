@@ -1,4 +1,4 @@
-## TL;DR - Minecraft Modification Controlled Succession License 1.0
+## TL;DR - Minecraft Modification Controlled Inheritance License 1.0
 
 - You may create and distribute independent Addons, including those using the Mod's API. Addons may use the original Mod's assets and a different license, provided they are genuine extensions rather than disguised Forks or Derivatives.
 - Textures, models, sounds, and other assets are considered part of the Mod. Forks and Addons may use them; REPs and Other Derivatives may not.
