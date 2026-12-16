@@ -3,7 +3,7 @@
 - You may create and distribute independent Addons, including those using the Mod's API. Addons may use the original Mod's assets and a different license, provided they are genuine extensions rather than disguised Forks or Derivatives.
 - Textures, models, sounds, and other assets are considered part of the Mod. Forks and Addons may use them; REPs and Other Derivatives may not.
 
-- You may create Forks. Before publicly distributing a compiled Fork under your own name on CurseForge, Modrinth, or MCMod, you must contact the Author on CurseForge, describe the intended changes, and obtain approval. If the Author does not respond within 90 days, the request is considered approved. This approval process applies to the sufficiency of the proposed changes, not to the project's classification as a Fork.
+- You may create Forks. Before publicly distributing a compiled Fork under your own name on CurseForge, Modrinth, or MCMod, you must contact the Author on CurseForge, describe the intended changes, and obtain approval. If the Author does not respond within 90 days, the request is considered approved.
 - The first publicly distributed version of a Fork must include the changes approved by the Author or described in the original request. No further approval is required for subsequent updates.
 - Forks must be free, credit the original Author, and be released under an Open Source License with complete, publicly available source code and necessary build materials. These requirements also apply to subsequent Forks.
 - You may create and distribute independent Reverse-Engineered Projects (REPs) without the Author's approval, provided they contain no code from the original Mod's Codebase and do not use the original Mod's assets, name, or branding.
