@@ -1,6 +1,6 @@
 # Minecraft Modification Controlled Inheritance License
 
-## 0. Definitions
+## §0. Definitions
 
 For the purposes of this License, the following terms shall have the meanings set forth below:
 
@@ -68,7 +68,7 @@ Any machine-learning system designed or used to generate, complete, transform, o
 
 ---
 
-## 1. Scope of the License
+## §1. Scope of the License
 
 **1.1.** This License governs the use, modification, and distribution of the Mod and the rights expressly granted under its terms.
 
@@ -80,7 +80,7 @@ Any machine-learning system designed or used to generate, complete, transform, o
 
 ---
 
-## 2. General Permissions
+## §2. General Permissions
 
 **2.1.** Users may download, examine, and use the Mod in accordance with this License.
 
@@ -106,7 +106,7 @@ No separate authorization or approval procedure is required for the public distr
 
 ---
 
-## 3. Restrictions
+## §3. Restrictions
 
 **3.1.** Users may not claim authorship of the original Mod or misrepresent their relationship with the Author.
 
@@ -118,7 +118,7 @@ No separate authorization or approval procedure is required for the public distr
 
 ---
 
-## 4. Personal Use
+## §4. Personal Use
 
 **4.1.** Users may download and use the Mod for personal, non-commercial purposes.
 
@@ -128,7 +128,7 @@ No separate authorization or approval procedure is required for the public distr
 
 ---
 
-## 5. Distribution of the Original Mod
+## §5. Distribution of the Original Mod
 
 **5.1.** The Author reserves the exclusive right to distribute the original Mod.
 
@@ -144,7 +144,7 @@ No separate authorization or approval procedure is required for the public distr
 
 ---
 
-## 6. Contributions
+## §6. Contributions
 
 **6.1.** Users may create and submit modifications to the Codebase.
 
@@ -160,7 +160,7 @@ No separate authorization or approval procedure is required for the public distr
 
 ---
 
-## 7. Right to Create and Distribute Forks
+## §7. Right to Create and Distribute Forks
 
 ### 7.1. Approval for Public Distribution
 
@@ -215,7 +215,7 @@ No separate authorization or approval procedure is required for the public distr
 
 ---
 
-## 8. Assets
+## §8. Assets
 
 **8.1.** Unless otherwise specified by the Author, Assets are considered part of the Mod.
 
@@ -249,7 +249,7 @@ No separate authorization or approval procedure is required for the public distr
 
 ---
 
-## 9. Addons
+## §9. Addons
 
 **9.1.** Users may develop and distribute Addons that extend or supplement the functionality of the Mod.
 
@@ -265,7 +265,7 @@ No separate authorization or approval procedure is required for the public distr
 
 ---
 
-## 10. Modpacks
+## §10. Modpacks
 
 **10.1.** Users may create Modpacks that include the original Mod.
 
@@ -277,7 +277,7 @@ No separate authorization or approval procedure is required for the public distr
 
 ---
 
-## 11. Author Responsibilities
+## §11. Author Responsibilities
 
 **11.1.** The Author must make the Mod's source code freely and publicly available.
 
@@ -285,7 +285,7 @@ No separate authorization or approval procedure is required for the public distr
 
 ---
 
-## 12. Author Rights
+## §12. Author Rights
 
 **12.1.** The Author retains the right to grant or revoke Contributor or Author status to any person associated with the Mod.
 
@@ -305,7 +305,7 @@ Any use of the Mod name by a Fork or Addon must not imply that the project is th
 
 ---
 
-## 13. Generative AI Prohibition
+## §13. Generative AI Prohibition
 
 **13.1.** For the purposes of this Section, Generative AI includes any machine-learning system designed or used to generate, complete, transform, or substantially modify source code, Assets, documentation, or other content in response to prompts, examples, or other input.
 
@@ -337,7 +337,7 @@ This includes, but is not limited to:
 
 ---
 
-## 14. Final Provisions
+## §14. Final Provisions
 
 **14.1.** If any provision of this License is found to be invalid or unenforceable, the remaining provisions shall remain in effect to the fullest extent permitted by applicable law.
 
